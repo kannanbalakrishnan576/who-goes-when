@@ -1,0 +1,21 @@
+{
+ "plan": "llm_base_haiku",
+ "scenario": "base",
+ "rules": {
+  "once": [],
+  "skills": [],
+  "windows": [],
+  "overlap": [],
+  "shifts": [],
+  "parts": []
+ },
+ "stats": {
+  "jobs_done": 40,
+  "urgent_done": 10,
+  "urgent_total": 10,
+  "deferred": [],
+  "driving_min": 907,
+  "overtime_min": 77,
+  "violations": 0
+ }
+}

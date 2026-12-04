@@ -1,0 +1,29 @@
+{
+ "plan": "llm_sick_2",
+ "scenario": "sick",
+ "rules": {
+  "once": [],
+  "skills": [],
+  "windows": [],
+  "overlap": [],
+  "shifts": [],
+  "parts": []
+ },
+ "stats": {
+  "jobs_done": 33,
+  "urgent_done": 10,
+  "urgent_total": 10,
+  "deferred": [
+   "J08",
+   "J21",
+   "J22",
+   "J23",
+   "J25",
+   "J31",
+   "J33"
+  ],
+  "driving_min": 825,
+  "overtime_min": 0,
+  "violations": 0
+ }
+}

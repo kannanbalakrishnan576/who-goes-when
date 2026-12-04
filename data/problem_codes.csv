@@ -1,0 +1,5 @@
+problem_code,name,skill,typical_minutes
+P01,No cooling,refrigerant,90
+P02,No heat,gas,75
+P03,Blower not running,electrical,60
+P04,Water at indoor unit,general,45

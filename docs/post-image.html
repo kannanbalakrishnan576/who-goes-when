@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Who goes, and when: LLM vs solver</title>
+<!-- Source for docs/post-image.png (1080x1080, rendered at 2x). Numbers from check.py on
+     data/plan_solver.csv and data/trials/llm_base_*.csv (everyone-in day). Render:
+     chrome --headless=new --hide-scrollbars --force-device-scale-factor=2 --window-size=1080,1080 --screenshot=docs/post-image.png docs/post-image.html -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--band:#14213D;--band-2:#1D2E52;--pick:#D4520E;--llm:#2B5C9E;--ground:#F6F3EC;--card:#FFFFFF;--line:#E2DBCD;--grid:#ECE6DA;
+    --ink:#14213D;--ink-2:#3A4660;--muted:#6B7385}
+  *{box-sizing:border-box;margin:0}
+  html,body{width:1080px;height:1080px;overflow:hidden}
+  body{background:var(--ground);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;position:relative}
+  .band{background:radial-gradient(120% 160% at 100% 0%,var(--band-2) 0%,var(--band) 60%);color:#fff;padding:44px 64px 36px}
+  .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:19px;letter-spacing:.16em;text-transform:uppercase;color:#A9B4CB}
+  h1{font-family:Archivo,sans-serif;font-weight:800;font-size:60px;line-height:1.02;letter-spacing:-.03em;margin-top:12px}
+  h1 em{font-style:normal;color:#F07A3A}
+  .sub{font-size:22px;color:#D5DCEA;margin-top:14px;line-height:1.35}
+  .wrap{padding:26px 64px 0}
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:22px 26px 14px}
+  .legend{display:flex;gap:28px;font-size:20px;color:var(--ink-2);margin-bottom:4px}
+  .legend i{display:inline-block;width:16px;height:16px;border-radius:50%;vertical-align:-1px;margin-right:9px}
+  svg text{font-family:"IBM Plex Mono",monospace}
+  .foot{font-size:18px;color:var(--muted);margin-top:16px;line-height:1.4}
+  .foot b{color:var(--ink);font-weight:600}
+  .stripe{position:absolute;left:0;right:0;bottom:0;height:18px;background:repeating-linear-gradient(135deg,var(--pick) 0 22px,var(--band) 22px 44px)}
+</style>
+</head>
+<body>
+  <div class="band">
+    <div class="eyebrow">Sample app &middot; Google OR-Tools CP-SAT</div>
+    <h1>Should the LLM schedule <em>the repair?</em></h1>
+    <p class="sub">One day: 40 jobs, 8 technicians, six rules. Every plan below passed every rule.</p>
+  </div>
+  <div class="wrap">
+    <div class="card">
+      <div class="legend"><span><i style="background:var(--pick)"></i>Solver</span><span><i style="background:var(--llm)"></i>LLM, five tries, same prompt</span></div>
+      <svg width="952" height="600" viewBox="0 0 952 600" role="img" aria-label="Scatter of jobs done against hours of driving and overtime. The solver alone is in the best corner: 40 jobs, 13.3 hours. LLM tries range from 36 to 40 jobs and 13.6 to 16.4 hours.">
+        <!-- plot area: x 13.0..16.8 h -> 90..920 ; y 35..40.6 jobs -> 520..40 -->
+        <g stroke="#ECE6DA" stroke-width="1.5">
+          <line x1="90" x2="920" y1="520" y2="520"/><line x1="90" x2="920" y1="434" y2="434"/><line x1="90" x2="920" y1="349" y2="349"/>
+          <line x1="90" x2="920" y1="263" y2="263"/><line x1="90" x2="920" y1="177" y2="177"/><line x1="90" x2="920" y1="91" y2="91"/>
+        </g>
+        <g font-size="18" fill="#6B7385" text-anchor="end">
+          <text x="78" y="526">35</text><text x="78" y="440">36</text><text x="78" y="355">37</text><text x="78" y="269">38</text><text x="78" y="183">39</text><text x="78" y="97">40</text>
+        </g>
+        <g font-size="18" fill="#6B7385" text-anchor="middle">
+          <text x="90" y="552">13 h</text><text x="308" y="552">14 h</text><text x="527" y="552">15 h</text><text x="745" y="552">16 h</text>
+        </g>
+        <text x="505" y="590" font-size="18" fill="#3A4660" text-anchor="middle">Driving + overtime, all vans (hours) &#8594; fewer is better</text>
+        <text x="16" y="28" font-size="18" fill="#3A4660">Jobs done (of 40) &#8593; more is better</text>
+        <!-- best corner -->
+        <rect x="92" y="44" width="300" height="96" rx="10" fill="#FCE9DC" opacity=".8"/>
+        <text x="104" y="132" font-size="15" fill="#B5440A">best corner</text>
+        <!-- LLM tries: (hours, jobs) -->
+        <g fill="#2B5C9E" stroke="#fff" stroke-width="3">
+          <circle cx="400" cy="434" r="13"/>  <!-- try 1: 14.42 h, 36 -->
+          <circle cx="472" cy="177" r="13"/>  <!-- try 2: 14.75 h, 39 -->
+          <circle cx="221" cy="434" r="13"/>  <!-- try 3: 13.60 h, 36 -->
+          <circle cx="640" cy="263" r="13"/>  <!-- try 4: 15.52 h, 38 -->
+          <circle cx="833" cy="91" r="13"/>   <!-- smaller model: 16.40 h, 40 -->
+        </g>
+        <g font-size="16" fill="#3A4660">
+          <text x="418" y="440">try 1</text><text x="490" y="183">try 2</text><text x="239" y="440">try 3</text>
+          <text x="658" y="269">try 4</text><text x="773" y="70">smaller model</text>
+        </g>
+        <!-- solver -->
+        <circle cx="162" cy="91" r="17" fill="#D4520E" stroke="#fff" stroke-width="3"/>
+        <text x="188" y="84" font-size="18" font-weight="600" fill="#14213D">Solver</text>
+        <text x="188" y="106" font-size="16" fill="#3A4660">40 jobs &middot; 13.3 h</text>
+      </svg>
+    </div>
+    <p class="foot"><b>Every LLM plan was valid.</b> None was the best, and each try came out different.
+    Same synthetic day; LLM tries reasoned only, with no code or solver (four by one model, one by a smaller one).</p>
+  </div>
+  <div class="stripe"></div>
+</body>
+</html>

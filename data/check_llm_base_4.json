@@ -1,0 +1,24 @@
+{
+ "plan": "llm_base_4",
+ "scenario": "base",
+ "rules": {
+  "once": [],
+  "skills": [],
+  "windows": [],
+  "overlap": [],
+  "shifts": [],
+  "parts": []
+ },
+ "stats": {
+  "jobs_done": 38,
+  "urgent_done": 10,
+  "urgent_total": 10,
+  "deferred": [
+   "J24",
+   "J36"
+  ],
+  "driving_min": 901,
+  "overtime_min": 30,
+  "violations": 0
+ }
+}

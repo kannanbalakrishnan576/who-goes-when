@@ -1,0 +1,21 @@
+{
+ "plan": "plan_solver",
+ "scenario": "base",
+ "rules": {
+  "once": [],
+  "skills": [],
+  "windows": [],
+  "overlap": [],
+  "shifts": [],
+  "parts": []
+ },
+ "stats": {
+  "jobs_done": 40,
+  "urgent_done": 10,
+  "urgent_total": 10,
+  "deferred": [],
+  "driving_min": 800,
+  "overtime_min": 0,
+  "violations": 0
+ }
+}

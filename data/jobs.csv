@@ -1,0 +1,41 @@
+job_id,problem_code,problem,skill,zone,duration_min,window,window_open,window_close,priority,likely_part
+J01,P03,Blower not running,electrical,South,90,AM,08:00,12:00,2,CB-50A
+J02,P01,No cooling,refrigerant,North,120,AM,08:00,12:00,2,CAP-45-5
+J03,P02,No heat,gas,South,75,PM,12:00,17:00,3,IND-MTR
+J04,P02,No heat,gas,North,75,Any,08:00,16:00,3,CB-50A
+J05,P04,Water at indoor unit,general,South,45,AM,08:00,12:00,2,FLT-SW
+J06,P04,Water at indoor unit,general,East,45,PM,12:00,17:00,2,CP-120
+J07,P02,No heat,gas,West,105,PM,12:00,17:00,3,CB-50A
+J08,P04,Water at indoor unit,general,East,75,AM,08:00,12:00,2,CP-120
+J09,P03,Blower not running,electrical,West,45,PM,12:00,17:00,2,CB-50A
+J10,P02,No heat,gas,West,60,AM,08:00,12:00,3,FS-01
+J11,P02,No heat,gas,North,75,AM,08:00,12:00,3,CB-50A
+J12,P01,No cooling,refrigerant,West,120,PM,12:00,17:00,2,CAP-45-5
+J13,P02,No heat,gas,Central,90,PM,12:00,17:00,2,IGN-HSI
+J14,P02,No heat,gas,West,90,AM,08:00,12:00,3,IGN-HSI
+J15,P03,Blower not running,electrical,West,75,PM,12:00,17:00,2,CAP-10
+J16,P01,No cooling,refrigerant,North,90,Any,08:00,16:00,2,CAP-45-5
+J17,P03,Blower not running,electrical,East,45,AM,08:00,12:00,2,BM-1/2HP
+J18,P04,Water at indoor unit,general,North,45,PM,12:00,17:00,1,FLT-SW
+J19,P04,Water at indoor unit,general,Central,75,PM,12:00,17:00,2,CP-120
+J20,P03,Blower not running,electrical,East,45,AM,08:00,12:00,2,BM-1/2HP
+J21,P04,Water at indoor unit,general,East,75,AM,08:00,12:00,2,EVAP-PAN
+J22,P01,No cooling,refrigerant,West,90,AM,08:00,12:00,1,HSK-01
+J23,P01,No cooling,refrigerant,South,90,AM,08:00,12:00,1,CAP-45-5
+J24,P03,Blower not running,electrical,Central,75,AM,08:00,12:00,2,CAP-10
+J25,P04,Water at indoor unit,general,Central,75,Any,08:00,16:00,1,DRN-KIT
+J26,P02,No heat,gas,Central,90,AM,08:00,12:00,2,IGN-HSI
+J27,P02,No heat,gas,Central,60,AM,08:00,12:00,3,IGN-HSI
+J28,P03,Blower not running,electrical,North,90,AM,08:00,12:00,2,BM-1/2HP
+J29,P02,No heat,gas,West,60,AM,08:00,12:00,2,CB-50A
+J30,P02,No heat,gas,North,75,AM,08:00,12:00,3,CB-50A
+J31,P04,Water at indoor unit,general,North,75,AM,08:00,12:00,1,CP-120
+J32,P02,No heat,gas,Central,60,AM,08:00,12:00,3,FS-01
+J33,P01,No cooling,refrigerant,East,120,Any,08:00,16:00,2,R410-25
+J34,P02,No heat,gas,Central,90,AM,08:00,12:00,3,IGN-HSI
+J35,P01,No cooling,refrigerant,Central,90,Any,08:00,16:00,2,FM-1/4HP
+J36,P01,No cooling,refrigerant,Central,90,AM,08:00,12:00,2,CAP-45-5
+J37,P04,Water at indoor unit,general,Central,45,AM,08:00,12:00,2,CP-120
+J38,P03,Blower not running,electrical,East,60,Any,08:00,16:00,2,CB-50A
+J39,P03,Blower not running,electrical,West,45,Any,08:00,16:00,1,BM-1/2HP
+J40,P01,No cooling,refrigerant,South,90,Any,08:00,16:00,1,CAP-45-5

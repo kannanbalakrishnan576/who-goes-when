@@ -1,0 +1,24 @@
+{
+ "plan": "plan_solver_sick",
+ "scenario": "sick",
+ "rules": {
+  "once": [],
+  "skills": [],
+  "windows": [],
+  "overlap": [],
+  "shifts": [],
+  "parts": []
+ },
+ "stats": {
+  "jobs_done": 38,
+  "urgent_done": 10,
+  "urgent_total": 10,
+  "deferred": [
+   "J23",
+   "J40"
+  ],
+  "driving_min": 878,
+  "overtime_min": 91,
+  "violations": 0
+ }
+}

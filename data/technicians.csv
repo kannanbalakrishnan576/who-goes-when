@@ -1,0 +1,9 @@
+tech_id,skills,home_zone,shift_start,shift_end,max_overtime_min
+T-201,gas;electrical,North,08:00,17:00,60
+T-205,gas,East,08:00,17:00,60
+T-212,refrigerant,West,08:00,17:00,60
+T-218,refrigerant;electrical,South,08:00,17:00,60
+T-221,gas;refrigerant,Central,08:00,17:00,60
+T-233,electrical,North,08:00,17:00,60
+T-240,gas,South,08:00,17:00,60
+T-247,refrigerant;gas,West,08:00,17:00,60
